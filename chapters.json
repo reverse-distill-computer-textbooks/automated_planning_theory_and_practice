@@ -1,0 +1,152 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. What a plan commits to",
+    "part": "Overview"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Models for classical planning",
+    "part": "I · Classical planning"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Where planning complexity comes from",
+    "part": "I · Classical planning"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Search through states and goals",
+    "part": "I · Classical planning"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Search through partial plans",
+    "part": "I · Classical planning"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Planning with graphs",
+    "part": "I · Classical planning"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Boolean encodings of plans",
+    "part": "I · Classical planning"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Planning as constraint satisfaction",
+    "part": "I · Classical planning"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Heuristics for choosing a search direction",
+    "part": "II · Neoclassical planning"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Rules for acceptable traces",
+    "part": "II · Neoclassical planning"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Planning with task hierarchies",
+    "part": "III · Nonclassical representations"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Proof-directed planning",
+    "part": "III · Nonclassical representations"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Representing temporal constraints",
+    "part": "IV · Time and resources"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Assembling temporal plans",
+    "part": "IV · Time and resources"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Scheduling limited resources",
+    "part": "IV · Time and resources"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Uncertainty with probabilistic transitions",
+    "part": "V · Uncertainty"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Planning with qualitative reachability",
+    "part": "V · Uncertainty"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Constraint encodings under uncertainty",
+    "part": "V · Uncertainty"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. An autonomy case study in space science",
+    "part": "VI · Applications"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Planning abstractions for robotics",
+    "part": "VI · Applications"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Planning as a manufacturability check",
+    "part": "VI · Applications"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. A historical case of coordinating emergency tasks",
+    "part": "VI · Applications"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. Planning card play with hidden information",
+    "part": "VI · Applications"
+  },
+  {
+    "file": "docs/24.md",
+    "title": "24. What else a planning system can do",
+    "part": "VII · Conclusion"
+  },
+  {
+    "file": "docs/app-a.md",
+    "title": "Appendix A. Search and complexity foundations",
+    "part": "VIII · Appendices"
+  },
+  {
+    "file": "docs/app-b.md",
+    "title": "Appendix B. Logic as a planning notation",
+    "part": "VIII · Appendices"
+  },
+  {
+    "file": "docs/app-c.md",
+    "title": "Appendix C. Checking properties across executions",
+    "part": "VIII · Appendices"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "Edition and scope",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter self-check",
+    "part": "Guide"
+  }
+]
