@@ -32,37 +32,37 @@
   {
     "file": "docs/06.md",
     "title": "6. Planning with graphs",
-    "part": "I · Classical planning"
+    "part": "II · Neoclassical planning"
   },
   {
     "file": "docs/07.md",
     "title": "7. Boolean encodings of plans",
-    "part": "I · Classical planning"
+    "part": "II · Neoclassical planning"
   },
   {
     "file": "docs/08.md",
     "title": "8. Planning as constraint satisfaction",
-    "part": "I · Classical planning"
+    "part": "II · Neoclassical planning"
   },
   {
     "file": "docs/09.md",
     "title": "9. Heuristics for choosing a search direction",
-    "part": "II · Neoclassical planning"
+    "part": "III · Heuristics and control"
   },
   {
     "file": "docs/10.md",
     "title": "10. Rules for acceptable traces",
-    "part": "II · Neoclassical planning"
+    "part": "III · Heuristics and control"
   },
   {
     "file": "docs/11.md",
     "title": "11. Planning with task hierarchies",
-    "part": "III · Nonclassical representations"
+    "part": "III · Heuristics and control"
   },
   {
     "file": "docs/12.md",
     "title": "12. Proof-directed planning",
-    "part": "III · Nonclassical representations"
+    "part": "III · Heuristics and control"
   },
   {
     "file": "docs/13.md",
